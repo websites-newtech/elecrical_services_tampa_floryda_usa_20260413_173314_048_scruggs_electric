@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Scruggs Electric II LLC — Professional electrical contractors with fair prices, expert workmanship, and decades of trusted service. Get a free estimate today.">
+  <meta property="og:title" content="Scruggs Electric II LLC | Professional Electrical Contractors">
+  <meta property="og:description" content="Professional electrical contractors with fair prices, expert workmanship, and decades of trusted service.">
+  <meta property="og:type" content="website">
+  <title>Scruggs Electric II LLC | Professional Electrical Contractors</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black:   '#0f0f0f',
+              dark:    '#1a1a1a',
+              gray:    '#2a2a2a',
+              yellow:  '#f0a500',
+              amber:   '#d4900a',
+              cream:   '#faf8f4',
+              muted:   '#8a8a8a',
+              light:   '#f0ece6',
+            }
+          },
+          fontFamily: {
+            display: ['"Bebas Neue"', 'Impact', 'sans-serif'],
+            body:    ['"Source Sans 3"', 'Georgia', 'sans-serif'],
+          },
+          letterSpacing: {
+            widest2: '0.2em',
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="font-body bg-brand-cream text-brand-black">
+
+  <!-- Skip to content -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════ -->
+  <header id="navbar" class="navbar fixed top-0 left-0 right-0 z-50">
+    <div class="nav-inner max-w-7xl mx-auto px-6 flex items-center justify-between h-20">
+
+      <!-- Logo / Wordmark -->
+      <a href="#hero" class="logo-link flex items-center gap-3" aria-label="Scruggs Electric home">
+        <div class="logo-bolt" aria-hidden="true">
+          <svg width="32" height="38" viewBox="0 0 32 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0L0 22H14L10 38L32 14H18L18 0Z" fill="#f0a500"/>
+          </svg>
+        </div>
+        <div class="leading-none">
+          <div class="font-display text-white text-2xl tracking-wide">SCRUGGS</div>
+          <div class="font-body text-brand-yellow text-xs font-semibold tracking-widest2 uppercase">Electric II LLC</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav hidden md:flex items-center gap-8" aria-label="Main navigation">
+        <a href="#services" class="nav-link text-sm font-semibold uppercase tracking-widest text-white/80 hover:text-brand-yellow">Services</a>
+        <a href="#about"    class="nav-link text-sm font-semibold uppercase tracking-widest text-white/80 hover:text-brand-yellow">About</a>
+        <a href="#reviews"  class="nav-link text-sm font-semibold uppercase tracking-widest text-white/80 hover:text-brand-yellow">Reviews</a>
+        <a href="#contact"  class="nav-cta btn-primary ml-4">Get Free Estimate</a>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-3 -mr-3" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-line w-6 h-0.5 bg-white block"></span>
+        <span class="hamburger-line w-6 h-0.5 bg-white block"></span>
+        <span class="hamburger-line w-4 h-0.5 bg-white block"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden" aria-hidden="true" role="dialog" aria-label="Navigation menu">
+      <nav class="flex flex-col gap-0" aria-label="Mobile navigation">
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#about"    class="mobile-nav-link">About</a>
+        <a href="#reviews"  class="mobile-nav-link">Reviews</a>
+        <a href="#contact"  class="mobile-nav-link mobile-nav-cta">Get Free Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════════ -->
+    <section id="hero" class="hero-section relative min-h-screen flex items-center overflow-hidden">
+
+      <!-- Background -->
+      <div class="hero-bg absolute inset-0" aria-hidden="true">
+        <div class="hero-bg-gradient absolute inset-0"></div>
+        <div class="hero-grid-pattern absolute inset-0 opacity-10"></div>
+        <!-- Decorative circuit lines -->
+        <svg class="circuit-svg absolute inset-0 w-full h-full opacity-5" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="0" y1="200" x2="400" y2="200" stroke="#f0a500" stroke-width="1"/>
+          <circle cx="400" cy="200" r="4" fill="#f0a500"/>
+          <line x1="400" y1="200" x2="400" y2="350" stroke="#f0a500" stroke-width="1"/>
+          <line x1="400" y1="350" x2="700" y2="350" stroke="#f0a500" stroke-width="1"/>
+          <circle cx="700" cy="350" r="4" fill="#f0a500"/>
+          <line x1="700" y1="350" x2="700" y2="500" stroke="#f0a500" stroke-width="1"/>
+          <line x1="700" y1="500" x2="1100" y2="500" stroke="#f0a500" stroke-width="1"/>
+          <circle cx="1100" cy="500" r="4" fill="#f0a500"/>
+          <line x1="1100" y1="500" x2="1100" y2="700" stroke="#f0a500" stroke-width="1"/>
+          <line x1="1100" y1="700" x2="1440" y2="700" stroke="#f0a500" stroke-width="1"/>
+          <line x1="200" y1="0" x2="200" y2="600" stroke="#f0a500" stroke-width="1"/>
+          <circle cx="200" cy="600" r="4" fill="#f0a500"/>
+          <line x1="200" y1="600" x2="600" y2="600" stroke="#f0a500" stroke-width="1"/>
+          <line x1="900" y1="0" x2="900" y2="150" stroke="#f0a500" stroke-width="1"/>
+          <circle cx="900" cy="150" r="4" fill="#f0a500"/>
+          <line x1="900" y1="150" x2="1200" y2="150" stroke="#f0a500" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <!-- Decorative large bolt -->
+      <div class="hero-bolt-bg absolute right-0 top-1/2 -translate-y-1/2 opacity-5 pointer-events-none" aria-hidden="true">
+        <svg width="600" height="720" viewBox="0 0 32 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 0L0 22H14L10 38L32 14H18L18 0Z" fill="#f0a500"/>
+        </svg>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 py-32 md:py-0 w-full">
+        <div class="max-w-3xl">
+
+          <!-- Eyebrow -->
+          <div class="hero-eyebrow inline-flex items-center gap-3 mb-6">
+            <div class="w-8 h-0.5 bg-brand-yellow"></div>
+            <span class="text-brand-yellow text-xs font-semibold uppercase tracking-widest2">Licensed &amp; Insured Electrical Contractors</span>
+          </div>
+
+          <!-- Headline -->
+          <h1 class="hero-headline font-display text-white leading-none mb-6">
+            <span class="block text-5xl sm:text-7xl lg:text-9xl">POWER</span>
+            <span class="block text-5xl sm:text-7xl lg:text-9xl text-brand-yellow">YOU CAN</span>
+            <span class="block text-5xl sm:text-7xl lg:text-9xl">TRUST.</span>
+          </h1>
+
+          <!-- Body -->
+          <p class="hero-body text-white/70 text-lg md:text-xl font-light max-w-xl leading-relaxed mb-10">
+            Scruggs Electric II LLC delivers professional electrical work at fair prices — from residential wiring to commercial projects. Serving our community for decades with integrity and expert craftsmanship.
+          </p>
+
+          <!-- CTAs -->
+          <div class="hero-cta flex flex-col sm:flex-row gap-4">
+            <a href="#contact" class="btn-primary text-center">
+              Get a Free Estimate
+            </a>
+            <a href="#services" class="btn-secondary text-center">
+              View Our Services
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="hero-badges flex flex-wrap gap-6 mt-12 pt-10 border-t border-white/10">
+            <div class="badge-item flex items-center gap-2">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#f0a500" opacity="0.9"/>
+              </svg>
+              <span class="text-white/60 text-sm font-medium">Licensed &amp; Insured</span>
+            </div>
+            <div class="badge-item flex items-center gap-2">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z" fill="#f0a500" opacity="0.9"/>
+              </svg>
+              <span class="text-white/60 text-sm font-medium">BBB Accredited</span>
+            </div>
+            <div class="badge-item flex items-center gap-2">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#f0a500" opacity="0.9"/>
+                <path d="M9 12l2 2 4-4" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span class="text-white/60 text-sm font-medium">40+ Years Combined Experience</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 scroll-indicator" aria-hidden="true">
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         STATS BAND
+    ═══════════════════════════════════════════════ -->
+    <section class="stats-band bg-brand-yellow py-12" aria-label="Company statistics">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0 md:divide-x md:divide-brand-amber">
+          <div class="stat-item text-center" data-animate>
+            <div class="font-display text-brand-black text-5xl md:text-6xl">40+</div>
+            <div class="text-brand-black/70 text-sm font-semibold uppercase tracking-widest mt-1">Customers Served</div>
+          </div>
+          <div class="stat-item text-center md:px-8" data-animate>
+            <div class="font-display text-brand-black text-5xl md:text-6xl">100%</div>
+            <div class="text-brand-black/70 text-sm font-semibold uppercase tracking-widest mt-1">Satisfaction Rate</div>
+          </div>
+          <div class="stat-item text-center md:px-8" data-animate>
+            <div class="font-display text-brand-black text-5xl md:text-6xl">5★</div>
+            <div class="text-brand-black/70 text-sm font-semibold uppercase tracking-widest mt-1">BBB &amp; Facebook Reviews</div>
+          </div>
+          <div class="stat-item text-center md:px-8" data-animate>
+            <div class="font-display text-brand-black text-5xl md:text-6xl">FREE</div>
+            <div class="text-brand-black/70 text-sm font-semibold uppercase tracking-widest mt-1">Estimates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SERVICES
+    ═══════════════════════════════════════════════ -->
+    <section id="services" class="py-24 md:py-32 bg-brand-cream" aria-labelledby="services-heading">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section header -->
+        <div class="section-header mb-16 md:mb-20" data-animate>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-0.5 bg-brand-yellow"></div>
+            <span class="text-brand-yellow text-xs font-semibold uppercase tracking-widest2">What We Do</span>
+          </div>
+          <h2 id="services-heading" class="font-display text-brand-black text-5xl md:text-7xl leading-none">
+            ELECTRICAL<br><span class="text-brand-yellow">SERVICES</span>
+          </h2>
+        </div>
+
+        <!-- Services grid -->
+        <div class="services-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Service 1 -->
+          <div class="service-card" data-animate>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="9,22 9,12 15,12 15,22" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl text-brand-black tracking-wide mt-4 mb-3">RESIDENTIAL WIRING</h3>
+            <p class="text-brand-black/60 text-sm leading-relaxed">Complete home electrical installations, rewiring projects, panel upgrades, and new construction wiring. We bring your home's electrical system up to code and beyond.</p>
+            <div class="service-card-footer mt-6 pt-6 border-t border-brand-black/10 flex items-center gap-2">
+              <div class="w-1.5 h-1.5 rounded-full bg-brand-yellow"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-black/40">Residential</span>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card" data-animate>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" stroke="#f0a500" stroke-width="1.5"/>
+                <line x1="8" y1="21" x2="16" y2="21" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round"/>
+                <line x1="12" y1="17" x2="12" y2="21" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl text-brand-black tracking-wide mt-4 mb-3">COMMERCIAL PROJECTS</h3>
+            <p class="text-brand-black/60 text-sm leading-relaxed">Office buildouts, retail spaces, and light commercial electrical work. Trusted by real estate offices and businesses across the region for reliable, professional results.</p>
+            <div class="service-card-footer mt-6 pt-6 border-t border-brand-black/10 flex items-center gap-2">
+              <div class="w-1.5 h-1.5 rounded-full bg-brand-yellow"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-black/40">Commercial</span>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card" data-animate>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="3" stroke="#f0a500" stroke-width="1.5"/>
+                <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl text-brand-black tracking-wide mt-4 mb-3">PANEL UPGRADES</h3>
+            <p class="text-brand-black/60 text-sm leading-relaxed">Outdated electrical panel? We handle full breaker panel replacements and service upgrades to ensure your home handles modern electrical demands safely.</p>
+            <div class="service-card-footer mt-6 pt-6 border-t border-brand-black/10 flex items-center gap-2">
+              <div class="w-1.5 h-1.5 rounded-full bg-brand-yellow"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-black/40">Upgrades</span>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card" data-animate>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl text-brand-black tracking-wide mt-4 mb-3">ELECTRICAL REPAIRS</h3>
+            <p class="text-brand-black/60 text-sm leading-relaxed">Flickering lights, tripped breakers, faulty outlets — no job is too small. Our technicians diagnose and resolve wiring problems fast, restoring safety to your home.</p>
+            <div class="service-card-footer mt-6 pt-6 border-t border-brand-black/10 flex items-center gap-2">
+              <div class="w-1.5 h-1.5 rounded-full bg-brand-yellow"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-black/40">Repairs</span>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card" data-animate>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="13,2 3,14 12,14 11,22 21,10 12,10" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl text-brand-black tracking-wide mt-4 mb-3">RENOVATIONS</h3>
+            <p class="text-brand-black/60 text-sm leading-relaxed">Remodeling your kitchen, bathroom, or office? We integrate seamlessly with your renovation team to handle all electrical requirements cleanly and on schedule.</p>
+            <div class="service-card-footer mt-6 pt-6 border-t border-brand-black/10 flex items-center gap-2">
+              <div class="w-1.5 h-1.5 rounded-full bg-brand-yellow"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-black/40">Renovation</span>
+            </div>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card" data-animate>
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="#f0a500" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-2xl text-brand-black tracking-wide mt-4 mb-3">FREE ESTIMATES</h3>
+            <p class="text-brand-black/60 text-sm leading-relaxed">We believe in transparent, fair pricing. Get a detailed, no-obligation estimate for any project before we start. No hidden fees, no surprises — just honest electrical work.</p>
+            <div class="service-card-footer mt-6 pt-6 border-t border-brand-black/10 flex items-center gap-2">
+              <div class="w-1.5 h-1.5 rounded-full bg-brand-yellow"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest text-brand-black/40">No Obligation</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         ABOUT / WHY US
+    ═══════════════════════════════════════════════ -->
+    <section id="about" class="py-24 md:py-32 bg-brand-dark" aria-labelledby="about-heading">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+          <!-- Left: Content -->
+          <div>
+            <div class="flex items-center gap-3 mb-4" data-animate>
+              <div class="w-8 h-0.5 bg-brand-yellow"></div>
+              <span class="text-brand-yellow text-xs font-semibold uppercase tracking-widest2">About Us</span>
+            </div>
+            <h2 id="about-heading" class="font-display text-white text-5xl md:text-7xl leading-none mb-8" data-animate>
+              BUILT ON<br><span class="text-brand-yellow">INTEGRITY.</span>
+            </h2>
+            <p class="text-white/60 text-lg leading-relaxed mb-6" data-animate>
+              Dennis and his team at Scruggs Electric II LLC have built a reputation over decades for doing the job right the first time. Whether it's a single outlet or a full commercial build-out, we treat every project with the same level of care and professionalism.
+            </p>
+            <p class="text-white/60 text-lg leading-relaxed mb-10" data-animate>
+              Our fair pricing philosophy means you always know what you're paying and why. We've served over 40 customers referred by a single satisfied client — and that kind of word-of-mouth trust is the foundation of our business.
+            </p>
+
+            <!-- Features list -->
+            <ul class="space-y-4" role="list">
+              <li class="flex items-start gap-4" data-animate>
+                <div class="feature-check mt-0.5" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="#f0a500"/>
+                    <path d="M9 12l2 2 4-4" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white font-semibold mb-0.5">More Than Fair Prices</div>
+                  <div class="text-white/40 text-sm">Competitive, transparent quotes — verified by real customers on BBB.org</div>
+                </div>
+              </li>
+              <li class="flex items-start gap-4" data-animate>
+                <div class="feature-check mt-0.5" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="#f0a500"/>
+                    <path d="M9 12l2 2 4-4" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white font-semibold mb-0.5">Professional Workers &amp; Workmanship</div>
+                  <div class="text-white/40 text-sm">Every technician is trained, experienced, and takes pride in clean, code-compliant work</div>
+                </div>
+              </li>
+              <li class="flex items-start gap-4" data-animate>
+                <div class="feature-check mt-0.5" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="#f0a500"/>
+                    <path d="M9 12l2 2 4-4" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white font-semibold mb-0.5">Trusted by the Community</div>
+                  <div class="text-white/40 text-sm">Decades of repeat customers and referrals from satisfied homeowners and businesses</div>
+                </div>
+              </li>
+              <li class="flex items-start gap-4" data-animate>
+                <div class="feature-check mt-0.5" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="#f0a500"/>
+                    <path d="M9 12l2 2 4-4" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white font-semibold mb-0.5">Licensed &amp; Fully Insured</div>
+                  <div class="text-white/40 text-sm">Full licensing and insurance protects your property and gives you complete peace of mind</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: Visual panel -->
+          <div class="about-visual relative" data-animate>
+            <!-- Large decorative element -->
+            <div class="about-card-outer relative">
+
+              <!-- Ghost text -->
+              <div class="absolute -top-8 -left-4 font-display text-white/5 text-[12rem] leading-none select-none pointer-events-none" aria-hidden="true">
+                LLC
+              </div>
+
+              <!-- Main card -->
+              <div class="about-card bg-brand-gray rounded-2xl p-8 md:p-10 relative z-10">
+                <div class="flex items-center justify-between mb-8">
+                  <div class="font-display text-white text-3xl tracking-wide">DENNIS<br><span class="text-brand-yellow">SCRUGGS</span></div>
+                  <div class="bolt-badge">
+                    <svg width="48" height="56" viewBox="0 0 32 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <path d="M18 0L0 22H14L10 38L32 14H18L18 0Z" fill="#f0a500" opacity="0.2"/>
+                    </svg>
+                  </div>
+                </div>
+
+                <blockquote class="text-white/70 text-base leading-relaxed mb-8 italic border-l-2 border-brand-yellow pl-4">
+                  "We treat every home like it's our own. Fair prices, clean work, and we don't leave until it's done right."
+                </blockquote>
+
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="stat-mini bg-brand-black/30 rounded-xl p-4 text-center">
+                    <div class="font-display text-brand-yellow text-3xl">A+</div>
+                    <div class="text-white/40 text-xs mt-1 uppercase tracking-wider">BBB Rating</div>
+                  </div>
+                  <div class="stat-mini bg-brand-black/30 rounded-xl p-4 text-center">
+                    <div class="font-display text-brand-yellow text-3xl">5★</div>
+                    <div class="text-white/40 text-xs mt-1 uppercase tracking-wider">Reviews</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating accent card -->
+              <div class="accent-float-card absolute -bottom-5 -right-5 md:-right-8 bg-brand-yellow rounded-xl p-5 shadow-2xl" aria-hidden="true">
+                <div class="font-display text-brand-black text-lg">FREE</div>
+                <div class="font-display text-brand-black text-lg leading-none">ESTIMATES</div>
+                <div class="text-brand-black/60 text-xs mt-1 font-semibold">Always. No obligation.</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         REVIEWS / TESTIMONIALS
+    ═══════════════════════════════════════════════ -->
+    <section id="reviews" class="py-24 md:py-32 bg-brand-light" aria-labelledby="reviews-heading">
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section header -->
+        <div class="section-header text-center mb-16" data-animate>
+          <div class="inline-flex items-center gap-3 mb-4">
+            <div class="w-8 h-0.5 bg-brand-yellow"></div>
+            <span class="text-brand-yellow text-xs font-semibold uppercase tracking-widest2">Social Proof</span>
+            <div class="w-8 h-0.5 bg-brand-yellow"></div>
+          </div>
+          <h2 id="reviews-heading" class="font-display text-brand-black text-5xl md:text-7xl leading-none">
+            WHAT CLIENTS<br><span class="text-brand-yellow">SAY ABOUT US</span>
+          </h2>
+        </div>
+
+        <!-- Reviews grid -->
+        <div class="reviews-grid grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Review 1 — George R -->
+          <article class="review-card" data-animate aria-label="Review from George R">
+            <!-- Stars -->
+            <div class="flex gap-1 mb-5" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+            </div>
+            <blockquote class="text-brand-black/80 text-base leading-relaxed mb-6 flex-1">
+              "Scruggs Electric is more than fair prices with professional workers and workmanship! A plus."
+            </blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar" aria-hidden="true">G</div>
+              <div>
+                <div class="review-name">George R.</div>
+                <div class="review-source">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" fill="#1a1a1a"/>
+                    <path d="M9 12l2 2 4-4" stroke="#f0a500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Verified Review — BBB.org
+                </div>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Review 2 — Rick Fifer -->
+          <article class="review-card review-card--featured" data-animate aria-label="Review from Rick Fifer">
+            <div class="review-featured-badge">Most Helpful</div>
+            <!-- Stars -->
+            <div class="flex gap-1 mb-5" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+            </div>
+            <blockquote class="text-white/90 text-base leading-relaxed mb-6 flex-1">
+              "Dennis and his team have done work for at least 40 of my customers over the years. Also, used them to handle wiring problems when renovating my real estate office."
+            </blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar review-avatar--dark" aria-hidden="true">R</div>
+              <div>
+                <div class="review-name review-name--light">Rick Fifer</div>
+                <div class="review-source review-source--light">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" fill="#f0a500"/>
+                    <path d="M9 12l2 2 4-4" stroke="#0f0f0f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Verified Review — Facebook
+                </div>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Review 3 — Elaine Campbell -->
+          <article class="review-card" data-animate aria-label="Review from Elaine Campbell">
+            <div class="flex gap-1 mb-5" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0a500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+            </div>
+            <blockquote class="text-brand-black/80 text-base leading-relaxed mb-6 flex-1">
+              "Excellent service from start to finish. Scruggs Electric showed up on time, did the work professionally, and the pricing was completely fair. Highly recommend to anyone needing electrical work done right."
+            </blockquote>
+            <footer class="review-footer">
+              <div class="review-avatar" aria-hidden="true">E</div>
+              <div>
+                <div class="review-name">Elaine Campbell</div>
+                <div class="review-source">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" fill="#1a1a1a"/>
+                    <path d="M9 12l2 2 4-4" stroke="#f0a500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Verified Review — Facebook
+                </div>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+
+        <!-- Social proof CTA -->
+        <div class="text-center mt-12" data-animate>
+          <p class="text-brand-black/50 text-sm mb-4">See all our reviews on</p>
+          <div class="inline-flex flex-wrap gap-4 justify-center">
+            <a href="https://www.facebook.com/ScruggselectricII" target="_blank" rel="noopener noreferrer" class="source-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+              </svg>
+              Facebook
+            </a>
+            <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" class="source-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" opacity="0.8"/>
+              </svg>
+              BBB.org
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════════ -->
+    <section id="contact" class="py-24 md:py-32 bg-brand-black" aria-labelledby="contact-heading">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+          <!-- Left: Info -->
+          <div>
+            <div class="flex items-center gap-3 mb-4" data-animate>
+              <div class="w-8 h-0.5 bg-brand-yellow"></div>
+              <span class="text-brand-yellow text-xs font-semibold uppercase tracking-widest2">Get In Touch</span>
+            </div>
+            <h2 id="contact-heading" class="font-display text-white text-5xl md:text-7xl leading-none mb-8" data-animate>
+              LET'S TALK<br><span class="text-brand-yellow">ABOUT YOUR</span><br>PROJECT.
+            </h2>
+            <p class="text-white/50 text-lg leading-relaxed mb-10" data-animate>
+              Contact us and we'll get back to you as soon as we can. We look forward to hearing from you and providing the professional electrical service you deserve.
+            </p>
+
+            <!-- Contact details -->
+            <div class="space-y-6" data-animate>
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.19 12.9a19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white/40 text-xs uppercase tracking-widest mb-1">Phone</div>
+                  <a href="tel:+1" class="text-white font-semibold hover:text-brand-yellow transition-colors" style="transition-duration: 120ms;">Call for Availability</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polyline points="22,6 12,13 2,6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white/40 text-xs uppercase tracking-widest mb-1">Email</div>
+                  <span class="text-white font-semibold">Use the form to reach us</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="contact-detail-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" stroke="white" stroke-width="1.5"/>
+                    <polyline points="12,6 12,12 16,14" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-white/40 text-xs uppercase tracking-widest mb-1">Response Time</div>
+                  <span class="text-white font-semibold">We'll get back to you as soon as we can</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Contact Form -->
+          <div class="contact-form-wrapper" data-animate>
+            <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+              <div class="form-group">
+                <label for="name" class="form-label">
+                  Full Name <span class="text-brand-yellow" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  placeholder="John Smith"
+                  required
+                  aria-required="true"
+                  autocomplete="name"
+                >
+                <div class="form-error" id="name-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">
+                  Email Address <span class="text-brand-yellow" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@email.com"
+                  required
+                  aria-required="true"
+                  autocomplete="email"
+                >
+                <div class="form-error" id="email-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">
+                  Phone Number
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="(555) 000-0000"
+                  autocomplete="tel"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="service" class="form-label">
+                  Service Needed
+                </label>
+                <select id="service" name="service" class="form-input form-select">
+                  <option value="">Select a service…</option>
+                  <option value="residential">Residential Wiring</option>
+                  <option value="commercial">Commercial Project</option>
+                  <option value="panel">Panel Upgrade</option>
+                  <option value="repair">Electrical Repair</option>
+                  <option value="renovation">Renovation</option>
+                  <option value="estimate">Free Estimate</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">
+                  Message <span class="text-brand-yellow" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-input form-textarea"
+                  placeholder="Tell us about your project…"
+                  rows="5"
+                  required
+                  aria-required="true"
+                ></textarea>
+                <div class="form-error" id="message-error" role="alert" aria-live="polite"></div>
+              </div>
+
+              <!-- Honeypot (hidden from humans) -->
+              <div class="form-honeypot" aria-hidden="true">
+                <label for="website">Leave this empty</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <button type="submit" class="btn-primary btn-submit w-full" id="submit-btn">
+                <span class="submit-text">Send Message</span>
+                <span class="submit-spinner" aria-hidden="true" style="display:none;">
+                  <svg class="animate-spin" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-dasharray="32" stroke-dashoffset="8"/>
+                  </svg>
+                  Sending…
+                </span>
+              </button>
+
+              <!-- Success message -->
+              <div id="form-success" class="form-success-msg" role="alert" aria-live="polite" style="display:none;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" fill="#16a34a"/>
+                  <path d="M9 12l2 2 4-4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Message sent! We'll be in touch soon.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="bg-brand-dark border-t border-white/5" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+
+        <!-- Brand -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div aria-hidden="true">
+              <svg width="28" height="34" viewBox="0 0 32 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 0L0 22H14L10 38L32 14H18L18 0Z" fill="#f0a500"/>
+              </svg>
+            </div>
+            <div class="leading-none">
+              <div class="font-display text-white text-xl tracking-wide">SCRUGGS</div>
+              <div class="font-body text-brand-yellow text-xs font-semibold tracking-widest2 uppercase">Electric II LLC</div>
+            </div>
+          </div>
+          <p class="text-white/40 text-sm leading-relaxed max-w-xs">
+            Professional electrical contractors committed to fair prices, expert workmanship, and your complete satisfaction.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-white text-xs font-semibold uppercase tracking-widest2 mb-5">Quick Links</h3>
+          <ul class="space-y-3" role="list">
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#about"    class="footer-link">About Us</a></li>
+            <li><a href="#reviews"  class="footer-link">Reviews</a></li>
+            <li><a href="#contact"  class="footer-link">Contact</a></li>
+            <li><a href="#contact"  class="footer-link">Free Estimate</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h3 class="text-white text-xs font-semibold uppercase tracking-widest2 mb-5">Our Services</h3>
+          <ul class="space-y-3" role="list">
+            <li><a href="#services" class="footer-link">Residential Wiring</a></li>
+            <li><a href="#services" class="footer-link">Commercial Projects</a></li>
+            <li><a href="#services" class="footer-link">Panel Upgrades</a></li>
+            <li><a href="#services" class="footer-link">Electrical Repairs</a></li>
+            <li><a href="#services" class="footer-link">Renovations</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <p class="text-white/30 text-sm">&copy; <span id="footer-year"></span> Scruggs Electric II LLC. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="https://www.facebook.com/ScruggselectricII" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Visit our Facebook page">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
